@@ -37,7 +37,7 @@ The default bell (used when `ring_bell` is called without `sound`) is set via th
 Clone the repository, then register the server with your MCP client.
 
 ```bash
-git clone https://github.com/<your-username>/bell-mcp.git
+git clone git@github.com:taylor224/bell-mcp.git
 cd bell-mcp
 uv sync
 ```
